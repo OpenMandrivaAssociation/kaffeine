@@ -1,10 +1,10 @@
 Name:          kaffeine
 Version:       2.0.19
-Release:       1
+Release:       2
 Summary:       Media Player for Plasma 5
 Group:         Graphical desktop/KDE
 License:       GPLv2+
-Url:           https://kaffeine.kde.org/
+Url:           https://apps.kde.org/kaffeine/
 Source0:       https://invent.kde.org/multimedia/kaffeine/-/archive/v%{version}/kaffeine-v%{version}.tar.bz2
 #Source0:       http://download.kde.org/stable/kaffeine/%{name}-%{version}.tar.xz
 BuildRequires: cmake(ECM)
