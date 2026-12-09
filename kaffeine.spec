@@ -9,6 +9,7 @@ Source0:       https://invent.kde.org/multimedia/kaffeine/-/archive/v%{version}/
 #Source0:       http://download.kde.org/stable/kaffeine/%{name}-%{version}.tar.xz
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 BuildRequires: cmake(KF5CoreAddons)
 BuildRequires: cmake(KF5I18n)
 BuildRequires: cmake(KF5WidgetsAddons)
