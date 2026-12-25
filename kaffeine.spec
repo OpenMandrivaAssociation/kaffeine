@@ -37,7 +37,9 @@ support uses libdvbv5.
 %autosetup -n %{name}-v%{version}
 
 %build
+# %cmake does not pass a generator. The cooker build root has no make.
 %cmake \
+	-G Ninja \
 	-DENABLE_VLC_BACKEND=ON \
 	-DENABLE_FFMPEG_BACKEND=OFF
 %ninja
